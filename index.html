@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-country="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, viewport-fit=cover"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>casino</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat&family=Sofia+Sans:wght@800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+
+  </head>
+
+  <body>
+    <div class="page">
+      <div class="preloader">
+        <img alt="preloader" src="img/preloader.svg" />
+      </div>
+      <div class="blur_wrap">
+        <div class="wrapper">
+          <header class="header">
+            <div class="container">
+              <div class="header__wrap">
+                <a class="header__logo" href="#">
+                  <img src="img/dice.png" alt="casino" />
+                </a>
+          </header>
+          <section class="game">
+            <div class="game-outer" id="game-1" style="display: block">
+              <div class="game__wrap">
+                <div class="game__title">
+                  <p>SPIN THE WHEEL AND GET YOUR BONUS</p>
+                </div>
+                <div class="bg-wrapper">
+                  <div class="wheel">
+                    <img
+                      data-img="./img/wheel"
+                      src="img/wheel/wheel.png"
+                      alt="Spinner"
+                      id="wheel-spinner"
+                      class="wheel__spinner wheel__spinner_moving"
+                    />
+                    <div class="wheel__bg"></div>
+                    <button class="wheel__btn" id="wheel-btn"></button>
+                  </div>
+                </div>
+                <button class="game__btn" id="game-btn">
+                  <span>Spin</span>
+                </button>
+              </div>
+            </div>
+            <div class="man">
+              <img src="img/man.png" alt="man" />
+            </div>
+            <div class="flamingo">
+              <img src="img/flamingo.png" alt="flamingo" />
+            </div>
+          </section>
+          <div class="coins coins_desktop parallax_img"></div>
+          <div class="coins coins_mob"></div>
+          <div class="tickets tickets_desktop parallax_img_second"></div>
+          <div class="tickets tickets_mob"></div>
+        </div>
+      </div>
+      <div class="overlay" id="overlay">
+        <div id="fireworks"></div>
+        <div class="popup popup_first" id="popup-first">
+          <div class="popup__wrap">
+            <div class="popup__content">
+              <div class="popup__logo">
+                <img src="img/popup/popup-logo.png" alt="popup logo" />
+              </div>
+              <div class="popup__title">
+                <span>PICK UP YOUR</span>
+                
+              </div>
+              <div class="popup__prize">
+                <span class="bonus">450% Welcome Package</span> <br />
+                <p class="en">Up to 3,00,000 for free</p>
+              </div>
+              <a class="popup__btn" href="#">
+                <span class="text-gradient">Claim bonus</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/fireworks.js"></script>
+    <script src="js/index.js" defer></script>
+  </body>
+</html>
+
+
